@@ -15,7 +15,7 @@ stages:
   - template: .azure-pipelines/build-template.yml
     parameters:
       arch: amd64
-      pool: sonicso1ES-amd64
+      pool: justForTesting
       sonic_slave: sonic-slave-trixie
       old_artifact_name: sonic-linux-kernel
       artifact_name: sonic-linux-kernel.amd64
@@ -25,7 +25,7 @@ stages:
   - template: .azure-pipelines/build-template.yml
     parameters:
       arch: amd64
-      pool: sonicso1ES-amd64
+      pool: justForTesting
       sonic_slave: sonic-slave-trixie
       old_artifact_name: sonic-linux-kernel
       artifact_name: sonic-linux-kernel.amd64.secure

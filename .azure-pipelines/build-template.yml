@@ -16,10 +16,10 @@ parameters:
 - name: pool
   type: string
   values:
-  - sonicso1ES-amd64
+  - justForTesting
   - sonicso1ES-arm64
   - sonicso1ES-armhf
-  default: sonicso1ES-amd64
+  default: justForTesting
 
 - name: timeout
   type: number
